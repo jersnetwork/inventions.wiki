@@ -1,0 +1,2 @@
+
+The sniffer is an implementation of TCP stream reassembly by extracting the application layer message off the data link layer by keeping track of TCP connections according to a search filter, and organizing the packets per connection by their TCP sequence numbers.  It’s written in C++ using Qt, libpcap, and posix threads.  
